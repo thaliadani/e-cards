@@ -1,0 +1,63 @@
+INSERT INTO tbl_collections (collectionSetName, releaseDate, totalCardsInCollection) VALUES
+('Base Set', '1999-01-09', 102),
+('Jungle', '1999-06-16', 64);
+
+INSERT INTO tbl_types (typeName) VALUES
+('Fire'), ('Water'), ('Grass'), ('Electric'), ('Psychic'), ('Fighting'), ('Colorless');
+
+INSERT INTO tbl_stages (stageName) VALUES
+('Basic'), ('Stage 1'), ('Stage 2');
+
+INSERT INTO tbl_cards (hp, name, info, attack, damage, weak, resis, retreat, cardNumberInCollection, collection_id, type_id, stage_id) VALUES
+(120,'Charizard','Flame Pokémon','Fire Spin','100','Water','None','3',4,1,1,3),
+(100,'Blastoise','Shellfish Pokémon','Hydro Pump','40+','Electric','None','3',2,1,2,3),
+(100,'Venusaur','Seed Pokémon','Solarbeam','60','Fire','None','2',15,1,3,3),
+(60,'Pikachu','Mouse Pokémon','Thunder Jolt','30','Fighting','None','1',58,1,4,1),
+(40,'Bulbasaur','Seed Pokémon','Leech Seed','20','Fire','None','1',44,1,3,1),
+(50,'Charmander','Lizard Pokémon','Ember','30','Water','None','1',46,1,1,1),
+(50,'Squirtle','Tiny Turtle Pokémon','Bubble','20','Electric','None','1',63,1,2,1),
+(60,'Ivysaur','Seed Pokémon','Vine Whip','30','Fire','None','2',30,1,3,2),
+(70,'Wartortle','Turtle Pokémon','Withdraw','20','Electric','None','1',42,1,2,2),
+(80,'Kadabra','Psi Pokémon','Recover','30','Psychic','None','2',32,1,5,2),
+(90,'Machamp','Superpower Pokémon','Seismic Toss','60','Psychic','None','3',8,1,6,3),
+(50,'Gastly','Gas Pokémon','Lick','10','Psychic','None','1',33,1,5,1),
+(60,'Haunter','Gas Pokémon','Nightmare','20','Psychic','None','1',29,1,5,2),
+(70,'Gengar','Shadow Pokémon','Dark Mind','30','Psychic','None','2',5,1,5,3),
+(90,'Snorlax','Sleeping Pokémon','Body Slam','30','Fighting','Psychic','4',11,2,7,1),
+(70,'Scyther','Mantis Pokémon','Slash','30','Fire','Fighting','2',10,2,3,1),
+(90,'Kangaskhan','Parent Pokémon','Comet Punch','20x','Fighting','None','3',5,2,7,1),
+(60,'Jigglypuff','Balloon Pokémon','Lullaby','10','Fighting','Psychic','1',54,2,7,1),
+(70,'Electabuzz','Electric Pokémon','Thunder Shock','30','Fighting','None','2',20,1,4,1),
+(80,'Hitmonchan','Punching Pokémon','Special Punch','40','Psychic','None','2',7,1,6,1),
+(60,'Oddish','Weed Pokémon','Absorb','10','Fire','None','1',58,2,3,1),
+(70,'Gloom','Weed Pokémon','Poisonpowder','20','Fire','None','2',36,2,3,2),
+(80,'Vileplume','Flower Pokémon','Petal Dance','40x','Fire','None','2',15,2,3,3),
+(50,'Meowth','Scratch Cat Pokémon','Pay Day','20','Fighting','None','1',56,2,7,1),
+(90,'Persian','Classy Cat Pokémon','Slash','30','Fighting','None','1',42,2,7,2),
+(70,'Rhyhorn','Spikes Pokémon','Horn Attack','30','Grass','None','2',61,2,6,1),
+(100,'Rhydon','Drill Pokémon','Horn Drill','50','Grass','None','3',45,2,6,2),
+(60,'Eevee','Evolution Pokémon','Quick Attack','20+','Fighting','None','1',55,2,7,1),
+(70,'Pidgey','Tiny Bird Pokémon','Gust','30','Electric','Fighting','1',57,2,7,1),
+(80,'Pidgeotto','Bird Pokémon','Whirlwind','20','Electric','Fighting','1',22,2,7,2),
+(120,'Pidgeot','Bird Pokémon','Hurricane','30','Electric','Fighting','2',8,2,7,3),
+(60,'Cubone','Lonely Pokémon','Bone Club','20','Grass','None','1',50,2,6,1),
+(90,'Marowak','Bone Keeper Pokémon','Bonemerang','30x','Grass','None','2',39,2,6,2),
+(70,'Tauros','Wild Bull Pokémon','Stomp','20+','Fighting','None','2',51,2,7,1),
+(80,'Mr. Mime','Barrier Pokémon','Meditate','10+','Psychic','None','1',6,2,5,1),
+(60,'Exeggcute','Egg Pokémon','Hypnosis','10','Fire','None','1',52,2,3,1),
+(80,'Exeggutor','Coconut Pokémon','Big Eggsplosion','20x','Fire','None','3',35,2,3,2),
+(70,'Doduo','Twin Bird Pokémon','Fury Attack','10x','Electric','None','1',48,2,7,1),
+(90,'Dodrio','Triple Bird Pokémon','Rage','10+','Electric','None','2',34,2,7,2),
+(60,'Paras','Mushroom Pokémon','Scratch','20','Fire','None','1',60,2,3,1),
+(70,'Parasect','Mushroom Pokémon','Spore','20','Fire','None','2',36,2,3,2),
+(80,'Butterfree','Butterfly Pokémon','Whirlwind','20','Fire','None','1',33,2,3,2),
+(50,'Venonat','Insect Pokémon','Stun Spore','10','Fire','None','1',63,2,3,1),
+(70,'Venomoth','Poison Moth Pokémon','Venom Powder','10','Fire','None','1',29,2,3,2),
+(60,'Clefairy','Fairy Pokémon','Sing','10','Fighting','Psychic','1',5,1,7,1),
+(90,'Clefable','Fairy Pokémon','Metronome','20','Fighting','Psychic','2',36,1,7,2),
+(70,'Nidoran♀','Poison Pin Pokémon','Scratch','20','Psychic','None','1',44,1,3,1),
+(80,'Nidorina','Poison Pin Pokémon','Double Kick','30x','Psychic','None','2',36,1,3,2),
+(90,'Nidoqueen','Drill Pokémon','Mega Punch','40','Psychic','None','3',7,1,3,3),
+(100,'Nidoking','Drill Pokémon','Thrash','30+','Psychic','None','3',11,1,3,3),
+(50,'Abra','Psi Pokémon','Psyshock','10','Psychic','None','1',43,1,5,1),
+(60,'Alakazam','Psi Pokémon','Confuse Ray','30','Psychic','None','3',1,1,5,3);
